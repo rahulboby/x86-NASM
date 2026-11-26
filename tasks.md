@@ -1,11 +1,15 @@
 # 15. Practical Programs and Exercises (these become your projects)
 
 * [D] Write a program that exits with a chosen status code
-* [ ] Write a program that prints a message using a Linux syscall
-* [ ] Implement integer arithmetic and a calculator (+, −, ×, ÷ with `idiv`)
-* [ ] Implement conditions and loops
+* [D] Write a program that prints a message using a Linux syscall
+* [D] Implement integer arithmetic and a calculator (+, −, ×, ÷ with `idiv`)
+* [D] Convert a multi-digit input into an integer - store it in a register, and print it
+* [D] Implement conditions and loops
+* [D] Check if Even or Odd - exit code
+* [D] Convert number in register into a buffer in RAM and print it using syscall
+* [D] Compare speeds of Assembly, C, Java, Python - loop to a million
 * [ ] Write and call a reusable assembly function
-* [ ] Write an array traversal and array-sum function
+* [D] Write an array traversal and array-sum function
 * [ ] Write a maximum-element function
 * [ ] Write a string-length function
 * [ ] Write a string-reverse function
